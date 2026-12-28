@@ -1,6 +1,4 @@
 module: rcore →
-
-
     // Window-related functions
     void InitWindow(int width, int height, const char *title);  // Initialize window and OpenGL context
     void CloseWindow(void);                                     // Close window and unload OpenGL context
